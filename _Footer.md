@@ -1,2 +1,1 @@
-### Take the Plaza's Temperature
-Maintained by: Santiago Orrego | Scope: Research repositories, digital field diaries, datasets, visualizations, methodological experiments and associated documentation.
+Take the Plaza’s Temperature — a Murcia repository exploring the rhythms, meanings, and everyday life of public space.
